@@ -1,6 +1,3 @@
-My Links
-
-***
 [Blogs](./Blogs)
 
 ***

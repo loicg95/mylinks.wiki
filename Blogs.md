@@ -14,3 +14,7 @@
 * [Etsy](https://codeascraft.com/)
 * [Uber](https://eng.uber.com/)
 * [Facebook](https://code.fb.com/)
+
+## Curated list
+
+* [Huge list /!\](https://github.com/kilimchoi/engineering-blogs)

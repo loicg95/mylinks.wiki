@@ -17,4 +17,4 @@
 
 ## Curated list
 
-* [Huge list /!\](https://github.com/kilimchoi/engineering-blogs)
+* [Huge list](https://github.com/kilimchoi/engineering-blogs)
